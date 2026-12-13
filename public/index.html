@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NovaCare Studio customer support chat" />
+  <title>NovaCare Studio — Support Chat</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="chat-window">
+    <header class="chat-header">
+      <div class="avatar" aria-hidden="true">NC</div>
+      <div class="chat-header-text">
+        <h1>NovaCare Studio</h1>
+        <p class="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Online — typically replies instantly
+        </p>
+      </div>
+    </header>
+
+    <section id="messages" class="messages" role="log" aria-live="polite" aria-label="Chat messages"></section>
+
+    <section class="faq-panel" aria-label="Frequently asked questions">
+      <h2>Frequently asked questions</h2>
+      <div id="faq-chips" class="chips">
+        <span class="chips-loading">Loading questions…</span>
+      </div>
+    </section>
+
+    <form id="chat-form" class="composer" autocomplete="off">
+      <label class="sr-only" for="message-input">Type your message</label>
+      <input
+        id="message-input"
+        name="message"
+        type="text"
+        placeholder="Type your message…"
+        autocomplete="off"
+        aria-describedby="composer-hint"
+      />
+      <span id="composer-hint" class="sr-only">Press Enter to send</span>
+      <button id="send-button" type="submit" disabled>Send</button>
+    </form>
+  </main>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

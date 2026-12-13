@@ -1,0 +1,20 @@
+{
+  "name": "novacare-studio",
+  "version": "0.1.0",
+  "description": "NovaCare Studio - AI customer-support chatbot demo",
+  "private": true,
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/chat.test.js"
+  },
+  "config": {
+    "port": 3000
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

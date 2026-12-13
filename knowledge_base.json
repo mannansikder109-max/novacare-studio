@@ -1,0 +1,408 @@
+{
+  "business": {
+    "name": "NovaCare Studio",
+    "tagline": "Advanced skincare & wellness in a calm studio setting",
+    "description": "Fictional business created for demonstration purposes",
+    "support_hours": "Mon-Fri 9:00-18:00, Sat 10:00-16:00 (Sun & public holidays closed)",
+    "phone": "+1 (800) 555-0142",
+    "email": "hello@novacarestudio.com",
+    "address": "128 Aurora Lane, Suite 4, Brightside District, Metro City",
+    "human_handoff_channel": "Phone, email, or scheduled callback within one business day"
+  },
+  "intents": [
+    {
+      "id": "hours_weekday",
+      "category": "opening_hours",
+      "question": "What are your opening hours on weekdays?",
+      "keywords": [
+        "hours",
+        "open",
+        "opening",
+        "weekday",
+        "monday",
+        "friday",
+        "when",
+        "close",
+        "closing",
+        "time",
+        "খোলার সময়",
+        "খোলা"
+      ],
+      "answer": "We're open Monday to Friday, 9:00-18:00, and Saturday, 10:00-16:00. We're closed on Sundays and public holidays."
+    },
+    {
+      "id": "hours_weekend",
+      "category": "opening_hours",
+      "question": "Are you open on weekends?",
+      "keywords": [
+        "weekend",
+        "saturday",
+        "sunday",
+        "weekend hours"
+      ],
+      "answer": "Yes, we're open Saturdays 10:00-16:00 and closed on Sundays. Weekend slots fill quickly, so booking ahead is recommended."
+    },
+    {
+      "id": "holiday_closure",
+      "category": "opening_hours",
+      "question": "Are you open on public holidays?",
+      "keywords": [
+        "holiday",
+        "holidays",
+        "closed",
+        "christmas",
+        "new year",
+        "public holiday"
+      ],
+      "answer": "We're closed on public holidays. Holiday closures are posted at the studio and on our website one week in advance."
+    },
+    {
+      "id": "quiet_times",
+      "category": "opening_hours",
+      "question": "When is the least busy time to visit?",
+      "keywords": [
+        "busy",
+        "quiet",
+        "crowded",
+        "wait",
+        "best time",
+        "peak"
+      ],
+      "answer": "Weekday mornings between 9:00 and 11:00 are our quietest. Saturdays and late afternoons are busiest, and walk-in waits are shortest before noon."
+    },
+    {
+      "id": "pricing_overview",
+      "category": "pricing",
+      "question": "How much do your services cost?",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "fee",
+        "rates",
+        "দাম",
+        "কত টাকা"
+      ],
+      "answer": "Facials start at $89, massage treatments at $99, and skin consultations are $49 (waived if you book a treatment the same day). Full prices are listed on our services page."
+    },
+    {
+      "id": "consultation_fee",
+      "category": "pricing",
+      "question": "Is the first consultation free?",
+      "keywords": [
+        "consultation",
+        "consult",
+        "free",
+        "first visit",
+        "assessment"
+      ],
+      "answer": "Your first 20-minute skin consultation is $49, and we waive the fee if you book any treatment during the same visit."
+    },
+    {
+      "id": "payment_methods",
+      "category": "pricing",
+      "question": "What payment methods do you accept?",
+      "keywords": [
+        "payment",
+        "pay",
+        "card",
+        "cash",
+        "apple pay",
+        "visa",
+        "methods"
+      ],
+      "answer": "We accept all major credit and debit cards, cash, Apple Pay, and Google Pay. Payment is taken at the end of your appointment."
+    },
+    {
+      "id": "discounts_packages",
+      "category": "pricing",
+      "question": "Do you offer discounts or packages?",
+      "keywords": [
+        "discount",
+        "package",
+        "bundle",
+        "loyalty",
+        "membership",
+        "deal",
+        "offer"
+      ],
+      "answer": "Yes - treatment packages save up to 15%, our $29/month membership gives 10% off all services, and seasonal offers run throughout the year."
+    },
+    {
+      "id": "services_offered",
+      "category": "services",
+      "question": "What services does NovaCare Studio offer?",
+      "keywords": [
+        "services",
+        "offer",
+        "treatments",
+        "facial",
+        "massage",
+        "what do you do"
+      ],
+      "answer": "We offer customized facials, LED light therapy, hydra-dermabrasion, therapeutic massage, and professional skin consultations, all performed by licensed therapists."
+    },
+    {
+      "id": "service_duration",
+      "category": "services",
+      "question": "How long does a treatment take?",
+      "keywords": [
+        "duration",
+        "how long",
+        "minutes",
+        "time",
+        "length",
+        "take"
+      ],
+      "answer": "Most treatments run 30-75 minutes: express facials are 30 minutes, signature facials 60, and massages 45-75. Your confirmation email lists the exact duration."
+    },
+    {
+      "id": "first_visit",
+      "category": "services",
+      "question": "What should I expect on my first visit?",
+      "keywords": [
+        "first visit",
+        "first time",
+        "expect",
+        "new client",
+        "arrival"
+      ],
+      "answer": "Please arrive 10 minutes early for a short intake form and consultation. We'll discuss your goals and tailor the treatment; the full visit usually takes about 75 minutes."
+    },
+    {
+      "id": "therapist_qualifications",
+      "category": "services",
+      "question": "Are your therapists qualified?",
+      "keywords": [
+        "qualified",
+        "therapist",
+        "licensed",
+        "certified",
+        "experience",
+        "staff"
+      ],
+      "answer": "Yes - every therapist is state-licensed with at least three years of experience and holds current certifications in skin care and hygiene standards."
+    },
+    {
+      "id": "how_to_book",
+      "category": "booking",
+      "question": "How do I book an appointment?",
+      "keywords": [
+        "book",
+        "booking",
+        "appointment",
+        "reserve",
+        "schedule",
+        "বুকিং",
+        "রিজার্ভ"
+      ],
+      "answer": "Book online through our website, by phone at +1 (800) 555-0142, or in person at the studio. Online booking is the fastest and gives you instant confirmation."
+    },
+    {
+      "id": "advance_booking",
+      "category": "booking",
+      "question": "How far in advance can I book?",
+      "keywords": [
+        "advance",
+        "ahead",
+        "future",
+        "earliest",
+        "reschedule date",
+        "book",
+        "booking"
+      ],
+      "answer": "You can book up to 60 days ahead. For weekends and evenings we recommend booking 1-2 weeks in advance, as those slots fill quickly."
+    },
+    {
+      "id": "cancellation_policy",
+      "category": "booking",
+      "question": "What is your cancellation policy?",
+      "keywords": [
+        "cancel",
+        "cancellation",
+        "reschedule",
+        "change",
+        "48 hours",
+        "notice",
+        "appointment",
+        "postpone",
+        "booking"
+      ],
+      "answer": "Cancel or reschedule free of charge up to 48 hours before your appointment. Later cancellations are charged 50% of the service price, and no-shows are charged in full."
+    },
+    {
+      "id": "walk_ins",
+      "category": "booking",
+      "question": "Do you accept walk-ins?",
+      "keywords": [
+        "walk-in",
+        "walk in",
+        "without appointment",
+        "no appointment",
+        "accept",
+        "take"
+      ],
+      "answer": "Walk-ins are welcome when slots are available, though weekends often book out. For guaranteed same-day service, please call ahead."
+    },
+    {
+      "id": "late_arrival",
+      "category": "booking",
+      "question": "What happens if I'm late?",
+      "keywords": [
+        "late",
+        "delay",
+        "arrive",
+        "missed",
+        "punctual"
+      ],
+      "answer": "We hold your slot for 10 minutes. After that we'll shorten or rebook your treatment to respect the next client's time; late arrivals are still charged the full fee."
+    },
+    {
+      "id": "refund_policy",
+      "category": "refunds",
+      "question": "Can I get a refund?",
+      "keywords": [
+        "refund",
+        "money back",
+        "return",
+        "cancel refund"
+      ],
+      "answer": "Unused treatments can be refunded within 30 days of purchase with your receipt. Refunds go back to the original payment method within 5-10 business days."
+    },
+    {
+      "id": "package_refund",
+      "category": "refunds",
+      "question": "Can I refund an unused treatment package?",
+      "keywords": [
+        "package",
+        "bundle",
+        "remaining",
+        "unused",
+        "credit"
+      ],
+      "answer": "Packages are refundable for the unused portion within 90 days, less the discount applied to sessions already used. We can also convert the balance to account credit."
+    },
+    {
+      "id": "service_complaint",
+      "category": "refunds",
+      "question": "I'm unhappy with my treatment - what now?",
+      "keywords": [
+        "unhappy",
+        "complaint",
+        "dissatisfied",
+        "poor",
+        "redo",
+        "bad experience"
+      ],
+      "answer": "We're sorry to hear that. Contact us within 48 hours and we'll arrange a complimentary follow-up with a senior therapist, or offer a full refund if the issue can't be resolved."
+    },
+    {
+      "id": "email_response",
+      "category": "response_times",
+      "question": "How quickly will you reply to my message?",
+      "keywords": [
+        "reply",
+        "response",
+        "email",
+        "how long",
+        "wait",
+        "respond"
+      ],
+      "answer": "We reply to emails and chat messages within one business day - usually under 4 hours during opening hours. For urgent matters, please call us."
+    },
+    {
+      "id": "product_delivery",
+      "category": "response_times",
+      "question": "How long does product delivery take?",
+      "keywords": [
+        "delivery",
+        "shipping",
+        "ship",
+        "deliver",
+        "arrive",
+        "parcel"
+      ],
+      "answer": "Orders are processed within one business day. Standard delivery takes 3-5 business days; express delivery (1-2 days) is available at checkout for $9.95."
+    },
+    {
+      "id": "callback_time",
+      "category": "response_times",
+      "question": "How long until a specialist calls me back?",
+      "keywords": [
+        "callback",
+        "call back",
+        "call me",
+        "escalation",
+        "human",
+        "follow up"
+      ],
+      "answer": "If we've escalated your case, a specialist will call or email you within one business day - usually much sooner during support hours."
+    },
+    {
+      "id": "contact_information",
+      "category": "contact",
+      "question": "How can I contact NovaCare Studio?",
+      "keywords": [
+        "contact",
+        "phone",
+        "email",
+        "address",
+        "number",
+        "reach",
+        "ফোন",
+        "নম্বর",
+        "যোগাযোগ"
+      ],
+      "answer": "Call +1 (800) 555-0142, email hello@novacarestudio.com, or visit us at 128 Aurora Lane, Suite 4, Brightside District, Metro City. Live chat is available during opening hours."
+    },
+    {
+      "id": "location_parking",
+      "category": "contact",
+      "question": "Where are you located and is there parking?",
+      "keywords": [
+        "location",
+        "where",
+        "parking",
+        "directions",
+        "map",
+        "garage"
+      ],
+      "answer": "We're at 128 Aurora Lane, Suite 4, Brightside District, Metro City. Complimentary parking is available in the building's garage, with the first 2 hours validated."
+    }
+  ],
+  "smalltalk": [
+    {
+      "id": "greeting",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon"
+      ],
+      "answer": "Hello! Welcome to NovaCare Studio. I'm Nova, your virtual assistant. How can I help you today?"
+    },
+    {
+      "id": "thanks",
+      "keywords": [
+        "thanks",
+        "thank you",
+        "cheers",
+        "appreciate"
+      ],
+      "answer": "You're welcome! Is there anything else I can help you with?"
+    },
+    {
+      "id": "bye",
+      "keywords": [
+        "bye",
+        "goodbye",
+        "see you",
+        "have a good day"
+      ],
+      "answer": "Thanks for chatting with NovaCare Studio. We hope to see you soon - take care!"
+    }
+  ],
+  "escalation_message": "I'm sorry I couldn't find the right answer for that. I've flagged this for our support team - a human specialist will follow up within one business day (usually much sooner during opening hours, Mon-Fri 9:00-18:00). You can also reach us directly at +1 (800) 555-0142 or hello@novacarestudio.com."
+}
